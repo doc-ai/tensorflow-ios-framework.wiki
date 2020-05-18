@@ -4,6 +4,12 @@ Welcome to the tensorflow-ios-framework wiki!
 
 You're going to be building Tensorflow on macOS. If this is your first time building Tensorflow, you'll need to do a couple things first.
 
+Install Xcode and ensure you have a simulator installed in the Components preferences.
+
+Install the Xcode command line tools. If you've already been using Xcode you should already have these installed. If not, continue.
+
+Install [Homebrew](https://brew.sh/). As part of its installation the Xcode command line tools will also be installed.
+
 Install automake:
 
 ```
