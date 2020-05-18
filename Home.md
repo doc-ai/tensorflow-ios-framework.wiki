@@ -20,10 +20,11 @@ $ sudo xcode-select -p
 
 You should see some path with *Xcode.app* in it **and not** */Library/Developer/CommandLineTools*.
 
-Next use brew to install automake:
+Next use brew to install a number of additional utilities:
 
 ```
 $ brew install automake
+$ brew install libtool
 ```
 
 ## Building Tensorflow
