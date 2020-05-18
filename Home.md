@@ -2,7 +2,7 @@ Welcome to the tensorflow-ios-framework wiki!
 
 ## First Time Configuration
 
-You're going to be building Tensorflow on macOS. If this is your first time building Tensorflow, you'll need to do a couple things first.
+You're going to be compiling Tensorflow on macOS. If this is your first time compiling Tensorflow, you'll need to do a couple things first.
 
 Install Xcode and ensure you have a simulator installed in the Components preferences.
 
@@ -36,6 +36,10 @@ Change directories into *tensorflow/contrib/makefile/* and run the following com
 ```
 $ ./build_all_ios.sh
 ```
+
+Compile time is roughly 25 minutes on a top of the line iMac, so grab yourself a cup of coffee and come back.
+
+When finished you will find the build output in the *gen* directory, with the tensorflow build at *gen/lib*.
 
 ~
 
