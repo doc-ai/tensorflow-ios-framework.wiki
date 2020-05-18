@@ -10,7 +10,17 @@ Install the Xcode command line tools. If you've already been using Xcode you sho
 
 Install [Homebrew](https://brew.sh/). As part of its installation the Xcode command line tools will also be installed.
 
-Install automake:
+After installing Homebrew, xcode-select may point to the wrong active developer directory, which controls which copy of the developer tools are used. Reset to the default directory and confirm it is correct:
+
+```
+$ sudo xcode-select -r
+$ sudo xcode-select -p
+/Applications/Xcode.app/Contents/Developer
+```
+
+You should see some path with *Xcode.app* in it **and not** */Library/Developer/CommandLineTools*.
+
+Next use brew to install automake:
 
 ```
 $ brew install automake
