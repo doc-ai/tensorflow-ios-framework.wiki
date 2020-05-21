@@ -41,6 +41,16 @@ Compile time is roughly 25 minutes on a top of the line iMac, so grab yourself a
 
 When finished you will find the build output in the *gen* directory, with the tensorflow build at *gen/lib*.
 
+The protobuf library can be found at *gen/protobuf_ios/lib*.
+
+The nysnc library strangely be found at *downloads/nsync/builds/lipo.ios.c++11*.
+
+## Customizing Available Ops
+
+Add the op's op file and kernel file to *tf_op_files.txt* and rebuild.
+
+To date it's been unnecessary to make changes to *tf_pb_text_files.txt* or *tf_proto_files.txt*.
+
 ~
 
 Last updated 5/18/20
