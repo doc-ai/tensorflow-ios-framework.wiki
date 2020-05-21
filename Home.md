@@ -43,7 +43,7 @@ When finished you will find the build output in the *gen* directory, with the te
 
 The protobuf library can be found at *gen/protobuf_ios/lib*.
 
-The nysnc library strangely be found at *downloads/nsync/builds/lipo.ios.c++11*.
+The nysnc library be found at *downloads/nsync/builds/lipo.ios.c++11*.
 
 ## Customizing Available Ops
 
