@@ -51,6 +51,8 @@ Add the op's op file and kernel file to *tf_op_files.txt* and rebuild.
 
 To date it's been unnecessary to make changes to *tf_pb_text_files.txt* or *tf_proto_files.txt*.
 
+Learn more about [customizing the ops in your build](https://github.com/doc-ai/tensorflow-ios-framework/wiki/Add-and-Remove-Ops).
+
 ~
 
 Last updated 5/18/20
