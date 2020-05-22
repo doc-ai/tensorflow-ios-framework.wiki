@@ -29,7 +29,7 @@ $ brew install libtool
 
 ## Building Tensorflow
 
-Clone doc.ai's [Custom build of Tensorflow](https://github.com/doc-ai/tensorflow) and switch to the active custom development branch, currently *v1.13.0-rc2-ios-fixes*.
+Clone doc.ai's [Custom build of Tensorflow](https://github.com/doc-ai/tensorflow) and switch to the active custom development branch, currently *r1.15.doc.ai*.
 
 Change directories into *tensorflow/contrib/makefile/* and run the following command:
 
@@ -39,7 +39,7 @@ $ ./build_all_ios.sh
 
 Compile time is roughly 25 minutes on a top of the line iMac, so grab yourself a cup of coffee and come back.
 
-When finished you will find the build output in the *gen* directory, with the tensorflow build at *gen/lib*.
+When finished you'll find the build output in the *gen* directory, with the tensorflow build at *gen/lib*.
 
 The protobuf library can be found at *gen/protobuf_ios/lib*.
 
