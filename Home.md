@@ -37,7 +37,7 @@ Change directories into *tensorflow/contrib/makefile/* and run the following com
 $ ./build_all_ios.sh
 ```
 
-Compile time is roughly 25 minutes on a top of the line iMac, so grab yourself a cup of coffee and come back.
+Compile time is roughly 30 minutes on a top of the line iMac, so grab yourself a cup of coffee and come back.
 
 When finished you'll find the build output in the *gen* directory, with the tensorflow build at *gen/lib*.
 
