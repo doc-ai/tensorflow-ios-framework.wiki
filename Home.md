@@ -45,7 +45,7 @@ The protobuf library can be found at *gen/protobuf_ios/lib*.
 
 The nysnc library be found at *downloads/nsync/builds/lipo.ios.c++11*.
 
-## Compose the Framework
+## Composing the Framework
 
 Once the build is complete you can compose this framework by running the following script from the same directory:
 
