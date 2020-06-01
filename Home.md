@@ -96,7 +96,7 @@ $ bazel build --config=opt //tensorflow:libtensorflow_cc.so
 The files that must be added to Tensor/IO's *Classes/TensorFlow/SavedModel/* directory include:
 
 - The C/C++ files in *tensorflow/cc/saved_model/*, including headers, but not including tests
-- *saved_model.pb.h* and *saved_model.pb.cc* in bazel-genfiles/tensorflow/core/protobuf/
+- *saved_model.pb.h* and *saved_model.pb.cc* in *bazel-genfiles/tensorflow/core/protobuf/*
 
 If you are updating these files, you should also add them to the *saved_model* directory in the [tensorio-tensorflow-ios](https://github.com/doc-ai/tensorio-tensorflow-ios) pod repo.
 
