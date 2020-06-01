@@ -45,6 +45,16 @@ The protobuf library can be found at *gen/protobuf_ios/lib*.
 
 The nysnc library be found at *downloads/nsync/builds/lipo.ios.c++11*.
 
+## Compose the Framework
+
+Once the build is complete you can compose this framework by running the following script from the same directory:
+
+```
+$ ./create_full_ios_frameworks.sh
+```
+
+The framework will be placed in the local *gen/ios_frameworks* directory.
+
 ## Customizing Available Ops
 
 Add the op's op file and kernel file to *tf_op_files.txt* and rebuild.
@@ -92,4 +102,4 @@ If you are updating these files, you should also add them to the *saved_model* d
 
 ~
 
-Last updated 5/26/20
+Last updated 6/1/20
