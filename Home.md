@@ -59,47 +59,8 @@ The framework will be placed in the local *gen/ios_frameworks* directory.
 
 Add the op's op file and kernel file to *tf_op_files.txt* and rebuild.
 
-To date it's been unnecessary to make changes to *tf_pb_text_files.txt* or *tf_proto_files.txt*.
-
 Learn more about [customizing the ops in your build](https://github.com/doc-ai/tensorflow-ios-framework/wiki/Add-and-Remove-Ops).
-
-## Adding SavedModel to Tensor/IO
-
-It is actually Tensor/IO's responsibility to vend the SavedModel code, which is not included during the Tensorflow build step. But because we must also generate correctly versioned protobuf source files, which is done by building tensorflow for macOS, I have included this step here.
-
-You should only need to do this if you are building a new version of tensorflow for the first time and need to update the SavedModel code in Tensor/IO.
-
-First install [bazelisk](https://github.com/bazelbuild/bazelisk), a version manager for bazel which transparenty ensures you are using the correct version of bazel:
-
-```
-$ brew install bazelisk
-```
-
-And symlink *bazel* to it:
-
-```
-$ ln -s /usr/local/bin/bazelisk /usr/local/bin/bazel
-```
-
-From the tensorflow repo's root directory, configure it for a build. The default options should all be fine:
-
-```
-$ ./configure
-```
-
-Finally, build tensorflow for Darwin:
-
-```
-$ bazel build --config=opt //tensorflow:libtensorflow_cc.so
-```
-
-The files that must be added to Tensor/IO's *Classes/TensorFlow/SavedModel/* directory include:
-
-- The C/C++ files in *tensorflow/cc/saved_model/*, including headers, but not including tests
-- *saved_model.pb.h* and *saved_model.pb.cc* in *bazel-genfiles/tensorflow/core/protobuf/*
-
-If you are updating these files, you should also add them to the *saved_model* directory in the [tensorio-tensorflow-ios](https://github.com/doc-ai/tensorio-tensorflow-ios) pod repo.
 
 ~
 
-Last updated 6/1/20
+Last updated 6/12/20
