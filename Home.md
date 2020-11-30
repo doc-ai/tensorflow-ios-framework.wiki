@@ -29,7 +29,7 @@ $ brew install libtool
 
 ## Building Tensorflow
 
-Clone doc.ai's [Custom build of Tensorflow](https://github.com/doc-ai/tensorflow) and switch to the active custom development branch, currently *r1.15.doc.ai*.
+Clone doc.ai's [Custom build of Tensorflow](https://github.com/doc-ai/tensorflow) and switch to the active custom development branch, currently *r2.0.doc.ai*.
 
 Change directories into *tensorflow/contrib/makefile/* and run the following command:
 
